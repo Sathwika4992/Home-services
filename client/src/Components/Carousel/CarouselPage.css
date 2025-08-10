@@ -1,0 +1,17 @@
+.carousel-wrapper {
+    padding: 30px;
+}
+
+.carousel-img {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.carousel-image {
+    height: 45vh;
+    object-fit:fill ;
+    border-radius: 8px;
+}
+
+    
